@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.py[cod]
+backend/generated/
+backend/uploads/
+frontend/node_modules/
+frontend/dist/
+.env
+.tmp/
+.DS_Store
